@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Stratified Multimodal Sleep Analysis"
+version = "0.1.0"
+description = "Physionet challenge 2026 sleep analysis"
+authors = [
+    {name="Bálint Kristóf"}
+]
+maintainers=[
+    {name="Bálint Kristóf", email="balin.kristof.99@gmail.com"}
+]
+dependencies = [
+    "edfio",
+    "joblib",
+    "matplotlib",
+    "mne",
+    "neurokit2",
+    "numpy",
+    "pandas",
+    "pecg",
+    "pobm",
+    "scipy",
+    "scikit-learn",
+    "setuptools",
+    "tqdm",
+    "xgboost",
+    "yasa",
+    "wfdb",
+    "tsfresh",
+    "torch",
+    "torchvision",
+    "einops",
+    "loguru",
+    "h5py",
+    "huggingface-hub",
+    "transformers"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
